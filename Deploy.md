@@ -8,7 +8,7 @@ $ docker build -t apibot-monitor:tag .
 ```
 **Para executar o contêiner:**
 ```
-$ docker run -e TZ=Sao_Paulo -p 8000:8000 user/name_image:tag
+$ docker run -e TZ=America/Sao_Paulo -p 8000:8000 user/name_image:tag
 ```
 **Exemplo do Dockerfile para o projeto:**
 ```
