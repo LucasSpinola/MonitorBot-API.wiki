@@ -4,6 +4,21 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
   * ```
     {DB_FIRE}rtdb.firebaseio.com
     ```
+
+# Nas configurações do seu banco use o serviceAccountKey.json
+  * ```
+    firebaseConfig = {
+        apiKey: "",
+        authDomain: "",
+        databaseURL: "",
+        projectId: "",
+        storageBucket: "",
+        messagingSenderId: "",
+        appId: "",
+        measurementId: ""
+     };
+    ```
+
 # Coleções de Documentos
 
 ## Alunos
