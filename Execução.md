@@ -68,9 +68,7 @@ Clone o repositório do projeto do GitHub para a sua máquina usando o Git. Abra
 
 ## **Acesso via SSH**
 
-O processo de execução do Monitor Bot via SSH envolve uma série de etapas que permitem iniciar e executar o bot com sucesso. Essas etapas incluem acessar o servidor remotamente via SSH, navegar até o diretório do DiscordBot, ativar o ambiente virtual (virtual environment) apropriado e, finalmente, iniciar a execução do bot através do arquivo ```main.py```.
-
-Primeiro, é necessário acessar o servidor onde o DiscordBot está hospedado via SSH. Use o seguinte comando, substituindo seu_usuario pelo nome de usuário 
+Primeiro, é necessário acessar o servidor onde a API do Monitor Bot está hospedada via SSH. Use o seguinte comando, substituindo seu_usuario pelo nome de usuário 
 correto e seu_servidor pelo endereço IP ou nome de domínio do servidor:
 
 * ```
