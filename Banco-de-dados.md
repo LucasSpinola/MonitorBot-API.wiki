@@ -2,7 +2,7 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
 
 # Inicializando
   * ```
-    {URL}rtdb.firebaseio.com
+    {DB_FIRE}rtdb.firebaseio.com
     ```
 # Coleções de Documentos
 
@@ -10,7 +10,7 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
 
 É responsável por armazenar os dados dos alunos. Os dados incluem informações como o nome do aluno, seu ID único, a turma a que pertence, os resultados dos minitestes que ele realizou, o número de matrícula e sua frequência nas aulas, é usada para rastrear o desempenho acadêmico e a participação dos alunos durante as atividades.
   * ```
-    {URL_FB}/alunos
+    {DB_FIRE}/alunos
     ```
 
 **Representação alunos Json.** 
@@ -94,7 +94,7 @@ Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Iss
 
 Armazena informações sobre as turmas existentes no sistema, contém detalhes sobre cada turma, como identificação da turma, lista de alunos inscritos e outros dados relevantes relacionados à gestão e organização.
   * ```
-    {URL_FB}/consolidads
+    {URL_FB}/consolidadas
     ```
 
 ## Permissão
