@@ -6,10 +6,8 @@ O Docker é uma plataforma de código aberto que permite a criação, o envio e 
 ```
 $ docker build -t apibot-monitor:tag . 
 ```
-**Para executar o contêiner:**
-```
-$ docker run -e TZ=America/Sao_Paulo -p 8000:8000 user/name_image:tag
-```
+## **Para executar o contêiner:**
+
 **Exemplo do Dockerfile para o projeto:**
 ```
 #It instructs Docker Engine to use official python:3.10 as the base image
