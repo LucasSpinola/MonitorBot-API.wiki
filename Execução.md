@@ -31,7 +31,7 @@
 Clone o repositório do projeto do GitHub para a sua máquina usando o Git. Abra um terminal e execute o seguinte comando:
 
   ```
-   pip install firebase-admin](https://github.com/LucasSpinola/orivaldo-api.git
+   git clone https://github.com/LucasSpinola/MonitorBot-API.git
   ```
 
 * Configuração do Firebase:
