@@ -35,10 +35,9 @@ o Firebase Realtime Database é um banco de dados em tempo real baseado em nuvem
                     {
                         "nome": "Augusto dos Santos",
                         "matricula": 20230076970,
-                        "id": "0649804861",
-                        "turma": "02A",
-                        "frequencia":
-                          { "data" : "1" }
+                        "id_discord": "0649804861",
+                        "turma": "LOP",
+                        "sub_turma": "02A"
  
                      }
                } 
@@ -100,6 +99,8 @@ Os logs das perguntas não respondidas corretamente são mantidos nessa URL. Iss
 		"-NZTNtjTBZUz0VMJrwvz" {
                     {
                         "pergunta": "Horário de atendimento do professor?",
+                        "data": "1910-10-03",
+                        "id_discord": "777777777",
                      }
                } 
 	}
@@ -127,6 +128,85 @@ São mantidos os registros dos usuários que têm permissão de acesso ao banco 
                         "cargo": "Professor",
                         "id": "446132132164",
                         "nome": "Orivaldo Santana"
+                     }
+               } 
+	}
+    ```
+
+## Presenças
+
+São mantidos os registros dos usuários que realizam as atividades propostas pelo Monitor Bot. Assim guardando suas respostas a os minitestes, narrativo e presença.
+  * ```
+    {URL_FB}/presencas/{turma}/
+    ```
+
+**Representação presença Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "frequencia": {
+                           "2024-03-02": "P"
+                           "2024-03-04": "F"
+                         },
+                         "miniteste": {
+                            "T1": "A",
+                            "T2": "D"
+                         },
+                         "narrativo": {
+                            "resposta": "trocando o pneu do carro com chave",
+                            "resultado": "A sua resposta pode ser melhorada.",
+                            "similaridade": 0.77
+                         },
+                         "matricula": "7575757",
+                         "nome": "Alphonse Elric",
+                         "sub_turma": "02A",
+                     }
+               } 
+	}
+    ```
+
+## Turma
+
+Armazena informações das turmas criadas no banco de dados, contém detalhes sobre cada turma, como identificação da turma, professor, id do professor e periodo outros dados relevantes relacionados à gestão e organização.
+  * ```
+    {URL_FB}/turmas
+    ```
+
+**Representação turma Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "docente": "Orivaldo",
+                        "id_docente": "77777777",
+                        "periodo": "2024-1"
+                     }
+               } 
+	}
+    ```
+
+## Unidades
+
+Armazena informações das unidades criadas no banco de dados, contendo as datas agendadas para aulas dos alunos. Essas datas são armazenadas com as informações de data, hora de início e hora de término de cada aula. Isso permite que o sistema gerencie e acompanhe o calendário das aulas de forma eficiente.
+  * ```
+    {URL_FB}/unidades
+    ```
+
+**Representação unidades Json.** 
+ * ```
+	{
+		"-NZTNtjTBZUz0VMJrwvz" {
+                    {
+                        "Data": "2024-03-04",
+                        "HoraFinal": "12:20:00",
+                        "HoraInicial": "10:40:00"
+                     },
+                 "-NZTNtjTBZUz0VMJzmwt" {
+                    {
+                        "Data": "2024-03-08",
+                        "HoraFinal": "12:20:00",
+                        "HoraInicial": "10:40:00"
                      }
                } 
 	}
